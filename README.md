@@ -91,8 +91,8 @@ VGA 入力端子を持つディスプレイが必要です。なければ VGA→
 この picotool を用いて、ROM とフォントを書き込みます。picotool を実行する前に Pico を書き込みモードにしてください。書き込みモードになったらコマンドプロンプト等で以下を実行します（picotool の実行ファイルがあるディレクトリで作業すると楽です）。一度書き込むと書き込みモードが解除されるので、再度書き込みモードにしてから続けてください。
 
 ```
-picotool load -v -x NEWMON7.ROM -t bin -o 0x10070000
-picotool load -v -x mz700fon.dat -t bin -o 0x10074000
+picotool load -v -x NEWMON7.ROM -t bin -o 0x10030000
+picotool load -v -x mz700fon.dat -t bin -o 0x10034000
 ```
 
 - 実行テスト
